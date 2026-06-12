@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1c1c1c, #2b2b2b);
+  color: #e6e6e6;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+}
+
+h1 {
+  color: white;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  background: #444;
+  color: white;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+button:hover {
+  background: #666;
+}
+
+#letter {
+  display: none;
+  margin-top: 30px;
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: left;
+  line-height: 1.6;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.heart {
+  position: fixed;
+  top: 100%;
+  color: #aaa;
+  animation: float 5s linear infinite;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Happy Birthday, Praise ❤️</h1>
+  <p>A message from someone who loves you</p>
+
+  <button onclick="openLetter()">Open Message 💌</button>
+
+  <div id="letter">
+    <p>
+      Happy birthday baby ❤️<br><br>
+
+      I really love you and every little detail about you.<br>
+      From how small your eyes are to how wide you smile.<br><br>
+
+      I love every single moment of the past one year.<br><br>
+
+      I love how you make me feel wanted and safe, and how you notice everything about me.<br><br>
+
+      I love your weird obsession with my neck and ears and how you could kiss them all day.<br><br>
+
+      I love how you accept every weird part of me without making it a big deal.<br><br>
+
+      I could go on forever…<br><br>
+
+      Happy birthday Praise ❤️<br>
+      I love you and I hope we spend forever together.
+    </p>
+  </div>
+</div>
+
+<script>
+function openLetter() {
+  document.getElementById("letter").style.display = "block";
+}
+
+// floating hearts
+setInterval(() => {
+  let heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}, 300);
+</script>
+
+</body>
+</html>
